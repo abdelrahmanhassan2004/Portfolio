@@ -1,0 +1,16 @@
+/* Profile Image Styling */
+.profile-img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    border: 2px solid var(--accent);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.02);
+}
+
+/* Remove old placeholder styles if no longer needed, keeping grid layout ... */

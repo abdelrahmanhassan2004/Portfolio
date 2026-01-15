@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Abdelrahman Hassan Saeed - Educational Technology Developer specializing in digital learning solutions and instructional design.">
+    <title>Abdelrahman Hassan Saeed | Educational Technology Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/canvas.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">AHS<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <button class="close-menu-btn">&times;</button>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="hero-subtitle">Hello, I am</span>
+                <h1 class="hero-title">Abdelrahman Hassan Saeed</h1>
+                <h2 class="hero-role">Educational Technology Developer</h2>
+                <p class="hero-description">
+                    Bridging the gap between cutting-edge technology and pedagogical excellence to create immersive,
+                    impactful digital learning experiences.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <!-- Optional: Hero Visual/Graphic could go here -->
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-wrapper">
+            <div class="about-image reveal-on-scroll">
+                <img src="img/profile.png" alt="Abdelrahman Hassan Saeed" class="profile-img">
+            </div>
+            <div class="about-content reveal-on-scroll">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-text">
+                    I am an Educational Technology specialist with a profound commitment to revolutionizing learning
+                    through digital innovation. With a solid academic foundation from Ain Shams University, I fuse
+                    instructional design principles with technical expertise to build systems that not only educate but
+                    inspire.
+                </p>
+                <p class="section-text">
+                    My philosophy centers on an impact-driven approach: technology should serve the learner, making
+                    complex concepts accessible and engaging. From interactive courseware to robust learning management
+                    solutions, I am dedicated to crafting tools that empower educators and learners alike.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title text-center reveal-on-scroll">Technical & Professional Skills</h2>
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skill-card reveal-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>EdTech & Instructional Design</h3>
+                    <ul>
+                        <li>ADDIE & SAM Models</li>
+                        <li>Curriculum Development</li>
+                        <li>Digital Assessment Tools</li>
+                        <li>Blended Learning Strategies</li>
+                    </ul>
+                </div>
+                <!-- Category 2 -->
+                <div class="skill-card reveal-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Software & Tools</h3>
+                    <ul>
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>E-Learning Authoring Tools</li>
+                        <li>Multimedia Editing</li>
+                        <li>LMS Administration</li>
+                    </ul>
+                </div>
+                <!-- Category 3 -->
+                <div class="skill-card reveal-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>Learning Platforms</h3>
+                    <ul>
+                        <li>Moodle & Canvas</li>
+                        <li>Google Classroom</li>
+                        <li>Interactive Whiteboards</li>
+                        <li>Virtual Classroom Tools</li>
+                    </ul>
+                </div>
+                <!-- Category 4 -->
+                <div class="skill-card reveal-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>Professional Strengths</h3>
+                    <ul>
+                        <li>Project Management</li>
+                        <li>Public Speaking</li>
+                        <li>Academic Research</li>
+                        <li>Collaborative Problem Solving</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center reveal-on-scroll">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card reveal-on-scroll">
+                    <div class="project-content">
+                        <h3>Digital Book Conversion</h3>
+                        <p>Transformed traditional academic textbooks into fully interactive digital formats, enhancing
+                            accessibility and student engagement through multimedia integration.</p>
+                        <ul class="tags">
+                            <li>E-Pub</li>
+                            <li>HTML5</li>
+                            <li>Interactive Design</li>
+                        </ul>
+
+                    </div>
+                </article>
+                <!-- Project 2 -->
+                <article class="project-card reveal-on-scroll">
+                    <div class="project-content">
+                        <h3>Instructional Programming Module</h3>
+                        <p>Designed and developed a comprehensive instructional module for teaching introductory
+                            programming concepts, utilizing gamification elements to boost retention.</p>
+                        <ul class="tags">
+                            <li>Instructional Design</li>
+                            <li>Python</li>
+                            <li>Gamification</li>
+                        </ul>
+
+                    </div>
+                </article>
+                <!-- Project 3 -->
+                <article class="project-card reveal-on-scroll">
+                    <div class="project-content">
+                        <h3>Educational Audio Broadcasting</h3>
+                        <p>Produced a series of educational podcasts focusing on emerging technologies in education,
+                            demonstrating proficiency in audio engineering and content delivery.</p>
+                        <ul class="tags">
+                            <li>Audio Engineering</li>
+                            <li>Content Strategy</li>
+                            <li>Podcasting</li>
+                        </ul>
+
+                    </div>
+                </article>
+                <!-- Project 4 -->
+                <article class="project-card reveal-on-scroll">
+                    <div class="project-content">
+                        <h3>Interactive Electrical Board</h3>
+                        <p>Developed a physical-digital hybrid learning tool simulating electrical circuits, allowing
+                            students to experiment safely with complex wiring concepts.</p>
+                        <ul class="tags">
+                            <li>Physical Computing</li>
+                            <li>Simulation</li>
+                            <li>Hardware Integration</li>
+                        </ul>
+
+                    </div>
+                </article>
+                <!-- Project 5 -->
+                <article class="project-card reveal-on-scroll">
+                    <div class="project-content">
+                        <h3>Spreadsheet Educational Systems</h3>
+                        <p>Built automated educational management systems using advanced spreadsheet functions for
+                            grading, attendance, and performance analytics.</p>
+                        <ul class="tags">
+                            <li>Data Analysis</li>
+                            <li>Automation</li>
+                            <li>Excel/Sheets</li>
+                        </ul>
+
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title text-center reveal-on-scroll">Experience & Milestones</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date">2020 - Present</span>
+                        <h3>Educational Technology Student</h3>
+                        <span class="org">Ain Shams University</span>
+                        <p>Engaging in rigorous academic training focused on the intersection of pedagogy and
+                            technology. Specializing in designing digital learning environments and multimedia
+                            educational content.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date">2022</span>
+                        <h3>Micro-teaching & Academic Training</h3>
+                        <span class="org">Faculty of Specific Education</span>
+                        <p>lead micro-teaching sessions demonstrating effectiveness in classroom management and lesson
+                            planning. Applied theoretical knowledge to practical teaching scenarios.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="date">Various</span>
+                        <h3>Workshops & Academic Participation</h3>
+                        <span class="org">Educational Conferences</span>
+                        <p>Active participant in multiple workshops covering E-Learning standards, Digital Content
+                            Creation, and AI in Education. Consistently upskilling to stay ahead of industry trends.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center reveal-on-scroll">Services</h2>
+            <div class="services-grid">
+                <div class="service-card reveal-on-scroll">
+                    <i class="fas fa-pencil-ruler service-icon"></i>
+                    <h3>Instructional Design</h3>
+                    <p>Designing structured, effective digital courses and curricula tailored to specific learning
+                        objectives and audiences.</p>
+                </div>
+                <div class="service-card reveal-on-scroll">
+                    <i class="fas fa-photo-video service-icon"></i>
+                    <h3>Media Production</h3>
+                    <p>Creating high-quality educational videos, audio content, and interactive graphics to enhance the
+                        learning experience.</p>
+                </div>
+                <div class="service-card reveal-on-scroll">
+                    <i class="fas fa-layer-group service-icon"></i>
+                    <h3>E-Learning Content</h3>
+                    <p>Developing engaging SCORM-compliant packages and responsive web-based learning modules.</p>
+                </div>
+                <div class="service-card reveal-on-scroll">
+                    <i class="fas fa-tools service-icon"></i>
+                    <h3>Academic Tech Support</h3>
+                    <p>Providing technical assistance and consultation for implementing educational technologies in
+                        institutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section id="objective" class="section objective">
+        <div class="container objective-container reveal-on-scroll">
+            <h2 class="section-title">Career Objective</h2>
+            <p class="objective-text">
+                To spearhead innovation in the digital learning landscape by leveraging advanced educational
+                technologies. I aim to contribute to a forward-thinking organization where I can apply my skills in
+                instructional design to create measurable educational impact and drive the future of accessible
+                learning.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title text-center reveal-on-scroll">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal-on-scroll">
+                    <h3>Let's Collaborate</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
+                        visions.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1ANecYPY4H/" target="_blank" aria-label="Facebook"
+                            class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/201028322172" target="_blank" aria-label="WhatsApp"
+                            class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/in/abdelrahman-hassan-b67961370?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                            target="_blank" aria-label="LinkedIn" class="social-icon"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/abdelrahman_hassan22?igsh=MTYxcDRleDlpMjF5cw=="
+                            target="_blank" aria-label="Instagram" class="social-icon"><i
+                                class="fab fa-instagram"></i></a>
+
+                    </div>
+                </div>
+                <form class="contact-form reveal-on-scroll">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2024 Abdelrahman Hassan Saeed. All rights reserved.</p>
+            <a href="#hero" class="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/particles.js"></script>
+</body>
+
+</html>
